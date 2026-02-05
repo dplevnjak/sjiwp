@@ -1,0 +1,20 @@
+body {
+    background-color: rgb(55, 0, 255);
+    padding: 20px;
+}
+
+h1(
+    text-align: :center;
+    margin-bottom: 10px;
+)
+.kartica {
+    background-color: rgb(191, 222, 223);
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    
+.font {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    color: rgb(102, 160, 204);
+}
